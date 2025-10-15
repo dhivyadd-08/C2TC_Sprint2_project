@@ -1,0 +1,37 @@
+.customer-list-container {
+  width: 90%;
+  margin: 20px auto;
+}
+.customer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.customer-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.customer-details p {
+  margin: 5px 0;
+}
+.card-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.edit-btn {
+  background: #ffc107;
+}
+.delete-btn {
+  background: #dc3545;
+  color: #fff;
+}
+.edit-btn, .delete-btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
